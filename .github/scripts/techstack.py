@@ -2,7 +2,7 @@
 .github/projects.txt, aligned with spaces.
 
 Each list: a category name on its own line, then one indented line per entry: `Name | link`
-(or just `Name`), optionally followed by `| dates` (`2024`, `2024-03` or `2024-01..2024-03`): dated
+(or just `Name`), optionally followed by `| dates` (`2024`, `2024-03`, `2024-01..2024-03` or `2024-01..now`): dated
 entries are listed newest first, by end date, then by start date. A blank line starts a new group; groups are separate paragraphs on the page.
 Every list starts at the same place: each label is padded with Unicode spaces (em, en, thin…) up to
 the widest label of both lists, using character widths measured in GitHub's font
@@ -52,7 +52,9 @@ def newest_first(dates):
     A bare year counts as the end of that year."""
     if not dates:
         return (1, 0, 0)
-    month = lambda d: int(d[:4]) * 12 + (int(d[5:7]) if len(d) >= 7 else 12)
+    import datetime
+    today = datetime.date.today()
+    month = lambda d: today.year * 12 + today.month if d == "now" else int(d[:4]) * 12 + (int(d[5:7]) if len(d) >= 7 else 12)
     start, _, end = dates.partition("..")
     return (0, -month(end or start), -month(start))
 

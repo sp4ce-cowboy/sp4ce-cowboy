@@ -42,7 +42,7 @@ i'm currently working on an agent constitution to facilitate autonomous inter-ag
 **coursework**&ensp;&nbsp;&nbsp;&#8197;&#8202;[PeerPrep](https://github.com/sp4ce-cowboy/PeerPrep) · [TowerForge](https://github.com/sp4ce-cowboy/TowerForge) · [Space Peggle](https://github.com/sp4ce-cowboy/SpacePeggle) · [UniCa\$h](https://github.com/sp4ce-cowboy/tp) · [ChatterBox](https://github.com/sp4ce-cowboy/ip) · [Discrete Event Simulator](https://github.com/sp4ce-cowboy/discrete-event-simulator)<br>
 **systems**&emsp;&emsp;&ensp;&nbsp;&thinsp;&#8202;[Operating Systems](https://github.com/sp4ce-cowboy/operating-systems) · [Computer Organisation](https://github.com/sp4ce-cowboy/computer-organisation)<br>
 **engineering**&ensp;&nbsp;&nbsp;&thinsp;&thinsp;[Robotic System Design](https://github.com/sp4ce-cowboy/robotic-system-design) · [Housing System Dynamics](https://github.com/sp4ce-cowboy/housing-system-dynamics) · [SolidWorks CAD](https://github.com/sp4ce-cowboy/solidworks-cad) · [Autonomous Robot](https://github.com/sp4ce-cowboy/autonomous-robot)<br>
-**personal**&emsp;&emsp;&ensp;&nbsp;&#8202;[dashBoard](https://github.com/sp4ce-cowboy/dashBoard)
+**personal**&emsp;&emsp;&ensp;&nbsp;&#8202;[Agentic Index](https://github.com/sp4ce-cowboy/agentic-index-public) · [dashBoard](https://github.com/sp4ce-cowboy/dashBoard)
 <!-- end projects -->
 
 ### some stats

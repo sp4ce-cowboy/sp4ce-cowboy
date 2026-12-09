@@ -39,4 +39,5 @@ engineering
   SolidWorks CAD | https://github.com/sp4ce-cowboy/solidworks-cad | 2023-08..2023-11
   Housing System Dynamics | https://github.com/sp4ce-cowboy/housing-system-dynamics | 2023-10..2023-11
 personal
+  Agentic Index | https://github.com/sp4ce-cowboy/agentic-index-public | 2026-11..now
   dashBoard | https://github.com/sp4ce-cowboy/dashBoard | 2022-12
