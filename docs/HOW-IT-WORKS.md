@@ -30,7 +30,7 @@ Plain Markdown: a `sh` code block. Edit it directly in `README.md`.
 ### recent activity
 | Item | Source | Made by | Refreshed |
 |---|---|---|---|
-| Badges: all time, last 30 days, last 7 days, days coded (days with any coding activity) | WakaTime API | `wakatime_badges.py` writes `wakatime-*.json`; shields.io's [endpoint badge](https://shields.io/badges/endpoint-badge) draws them in WakaTime's colours | every 6 h |
+| Badges: all time, last 30 days, last 7 days, days active (days with any activity, coding or writing) | WakaTime API | `wakatime_badges.py` writes `wakatime-*.json`; shields.io's [endpoint badge](https://shields.io/badges/endpoint-badge) draws them in WakaTime's colours | every 6 h |
 
 ### my tech stack
 Plain text aligned with spaces, one line per category, no table. The list lives in
@@ -54,7 +54,7 @@ column shared by the two so they line up. Edit the list and run `python3 .github
 ### some stats
 | Item | Source | Made by | Refreshed |
 |---|---|---|---|
-| Coding time by language (left) | WakaTime all-time languages | `wakatime_cards.py` → `languages-{light,dark}.svg` | every 6 h |
+| Time by language, code and writing (Markdown, TeX) (left) | WakaTime all-time languages | `wakatime_cards.py` → `languages-{light,dark}.svg` | every 6 h |
 | Lines of code by language (right) | tokei over the repos in `loc-repos.txt` | `loc_card.py` → `loc-{light,dark}.svg` | daily |
 | GitHub stats with rank: stars, commits, PRs, merged PRs and their share, issues (495 × 220 px) | GitHub API | [github-readme-stats-action](https://github.com/stats-organization/github-readme-stats-action) → `github-stats-{light,dark}.svg` | daily |
 | Streak (`card_height=220`, so it matches the stats card beside it) | [streak-stats.demolab.com](https://streak-stats.demolab.com) | live | live |

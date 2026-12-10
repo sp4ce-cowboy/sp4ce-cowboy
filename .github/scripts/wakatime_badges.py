@@ -24,9 +24,9 @@ badges = {
     "last 30 days": short(month["cumulative_total"]["text"]),
     "all time": short(get("/all_time_since_today")["text"]),
 }
-days = get("/stats/all_time").get("days_minus_holidays")       # days with any coding activity
+days = get("/stats/all_time").get("days_minus_holidays")       # days with any activity, coding or writing
 if days:
-    badges["days coded"] = f"{days:,}"
+    badges["days active"] = f"{days:,}"
 out = pathlib.Path(__file__).resolve().parents[2] / "badges"
 out.mkdir(exist_ok=True)
 for label, value in badges.items():

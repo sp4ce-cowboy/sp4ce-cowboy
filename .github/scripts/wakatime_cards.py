@@ -1,6 +1,6 @@
 """Draw the WakaTime language card as SVG, in a light and a dark version, into badges/.
 
-  languages-{light,dark}.svg  all-time coding time by language (donut)
+  languages-{light,dark}.svg  all-time time by language, code and writing (Markdown, TeX) alike (donut)
 
 Reads the API key from WAKATIME_API_KEY (GitHub Actions secret) or ~/.wakatime-token.
 """
@@ -24,7 +24,7 @@ LANG_COLORS = {"Swift": "#F05138", "Python": "#3572A5", "Java": "#B07219", "Type
                "JavaScript": "#F1E05A", "TeX": "#3D6117", "Bash": "#89E051", "Shell": "#89E051",
                "CSS": "#663399", "C++": "#F34B7D", "C": "#555555", "HTML": "#E34C26", "Cocoa": "#438EFF",
                "Objective-C": "#438EFF", "Kotlin": "#A97BFF", "Go": "#00ADD8", "Rust": "#DEA584", "SQL": "#E38C00"}
-NOT_CODE = {"Markdown", "Other", "Text", "JSON", "YAML", "XML", "INI", "TOML", "Git Config", "Image (png)", "CSV"}
+NOT_CODE = {"Other", "Text", "JSON", "YAML", "XML", "INI", "TOML", "Git Config", "Image (png)", "CSV"}
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 
 def svg(w, h, body):
