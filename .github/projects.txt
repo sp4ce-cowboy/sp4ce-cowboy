@@ -33,6 +33,7 @@ coursework
 systems
   Computer Organisation | https://github.com/sp4ce-cowboy/computer-organisation | 2023-08..2023-11
   Operating Systems | https://github.com/sp4ce-cowboy/operating-systems | 2024-08..2024-11
+  Concurrent Programming | https://github.com/sp4ce-cowboy/concurrent-programming | 2026-02..2026-04
 engineering
   Robotic System Design | https://github.com/sp4ce-cowboy/robotic-system-design | 2024-10..2024-11
   Autonomous Robot | https://github.com/sp4ce-cowboy/autonomous-robot | 2022-08..2022-11
